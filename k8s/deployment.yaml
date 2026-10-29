@@ -12,8 +12,11 @@ spec:
       labels:
         app: storingsmelder
     spec:
-      containers:
-      - name: storingsmelder
-        image: ghcr.io/momo03alking-debug/storingsmelder:1.1
-        ports:
-        - containerPort: 8000
+     containers:
+        - name: storingsmelder
+          image: ghcr.io/momo03alking-debug/storingsmelder:1.1
+          ports:
+            - containerPort: 8000
+          env:
+            - name: DATABASE_URL
+              value: postgresql://postgres:postgres@db:5432/storingsmelder
