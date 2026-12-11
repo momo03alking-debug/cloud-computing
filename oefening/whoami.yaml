@@ -17,3 +17,6 @@ spec:
         image: traefik/whoami
         ports:
         - containerPort: 80
+        envFrom:
+        - configMapRef:
+            name: whoami-config

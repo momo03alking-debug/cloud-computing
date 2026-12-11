@@ -48,3 +48,6 @@ docker compose up -d --build
 4. Ga naar de web pagina
 
 Ga naar http://localhost:8000
+
+## Secret aanmaken
+Kopieer `k8s/secret.example.yaml` naar `k8s/secret.yaml` en vul de waarden in voor je `kubectl apply -f k8s/` uitvoert.
